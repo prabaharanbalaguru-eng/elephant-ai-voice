@@ -1,0 +1,32 @@
+from .schemas import Language
+
+# Catalogue availability is not a promise of equal accuracy across models.
+LANGUAGES = [
+    Language(code="en", name="English", native_name="English"),
+    Language(code="hi", name="Hindi", native_name="हिन्दी"),
+    Language(code="ta", name="Tamil", native_name="தமிழ்"),
+    Language(code="te", name="Telugu", native_name="తెలుగు"),
+    Language(code="kn", name="Kannada", native_name="ಕನ್ನಡ"),
+    Language(code="ml", name="Malayalam", native_name="മലയാളം"),
+    Language(code="bn", name="Bengali", native_name="বাংলা"),
+    Language(code="mr", name="Marathi", native_name="मराठी"),
+    Language(code="gu", name="Gujarati", native_name="ગુજરાતી"),
+    Language(code="pa", name="Punjabi", native_name="ਪੰਜਾਬੀ"),
+    Language(code="ur", name="Urdu", native_name="اردو", direction="rtl"),
+    Language(code="ar", name="Arabic", native_name="العربية", direction="rtl"),
+    Language(code="zh", name="Chinese", native_name="中文"),
+    Language(code="ja", name="Japanese", native_name="日本語"),
+    Language(code="ko", name="Korean", native_name="한국어"),
+    Language(code="fr", name="French", native_name="Français"),
+    Language(code="de", name="German", native_name="Deutsch"),
+    Language(code="es", name="Spanish", native_name="Español"),
+    Language(code="pt", name="Portuguese", native_name="Português"),
+    Language(code="it", name="Italian", native_name="Italiano"),
+    Language(code="nl", name="Dutch", native_name="Nederlands"),
+    Language(code="ru", name="Russian", native_name="Русский"),
+    Language(code="tr", name="Turkish", native_name="Türkçe"),
+    Language(code="id", name="Indonesian", native_name="Bahasa Indonesia"),
+    Language(code="th", name="Thai", native_name="ไทย"),
+    Language(code="vi", name="Vietnamese", native_name="Tiếng Việt"),
+    Language(code="sw", name="Swahili", native_name="Kiswahili"),
+]
