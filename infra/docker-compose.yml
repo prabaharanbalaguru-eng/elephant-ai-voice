@@ -1,0 +1,30 @@
+services:
+  api:
+    build:
+      context: ../services/api
+    environment:
+      APP_ENV: development
+      CORS_ORIGINS: http://localhost:5173
+      VOICE_PROVIDER: ${VOICE_PROVIDER:-demo}
+      WHISPER_MODEL: ${WHISPER_MODEL:-small}
+      MAX_UPLOAD_MB: ${MAX_UPLOAD_MB:-25}
+    ports:
+      - "8000:8000"
+    volumes:
+      - ../services/api:/app
+      - model-cache:/root/.cache/huggingface
+    restart: unless-stopped
+
+  web:
+    build:
+      context: ../apps/web
+      args:
+        VITE_API_BASE_URL: http://localhost:8000
+    ports:
+      - "5173:80"
+    depends_on:
+      - api
+    restart: unless-stopped
+
+volumes:
+  model-cache:
